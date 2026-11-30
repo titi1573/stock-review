@@ -1,0 +1,2582 @@
+{
+  "total_count": 226,
+  "sectors": [
+    {
+      "sector": "通用设备",
+      "count": 22,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "川润股份",
+        "code": "002272",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "中南文化",
+          "code": "002445",
+          "consecutive": 1,
+          "change_pct": 10.031347274780273,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "川润股份",
+          "code": "002272",
+          "consecutive": 2,
+          "change_pct": 10.037175178527832,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "钶锐锶",
+          "code": "688827",
+          "consecutive": 2,
+          "change_pct": 20.002302169799805,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "精测电子",
+          "code": "300567",
+          "consecutive": 2,
+          "change_pct": 20.001991271972656,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "宏盛股份",
+          "code": "603090",
+          "consecutive": 2,
+          "change_pct": 10.007974624633789,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "华东数控",
+          "code": "002248",
+          "consecutive": 1,
+          "change_pct": 9.988248825073242,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "恒而达",
+          "code": "300946",
+          "consecutive": 1,
+          "change_pct": 20.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "沈阳机床",
+          "code": "000410",
+          "consecutive": 1,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "恒进感应",
+          "code": "920870",
+          "consecutive": 1,
+          "change_pct": 30.000001907348633,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "秦川机床",
+          "code": "000837",
+          "consecutive": 1,
+          "change_pct": 9.956709861755371,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "夏厦精密",
+          "code": "001306",
+          "consecutive": 2,
+          "change_pct": 10.001980781555176,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "锋龙股份",
+          "code": "002931",
+          "consecutive": 1,
+          "change_pct": 10.00800609588623,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "五洲新春",
+          "code": "603667",
+          "consecutive": 2,
+          "change_pct": 9.995903015136719,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "金沃股份",
+          "code": "300984",
+          "consecutive": 1,
+          "change_pct": 19.992324829101562,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "宁波东力",
+          "code": "002164",
+          "consecutive": 2,
+          "change_pct": 10.012948036193848,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "国机精工",
+          "code": "002046",
+          "consecutive": 2,
+          "change_pct": 9.990043640136719,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "东睦股份",
+          "code": "600114",
+          "consecutive": 2,
+          "change_pct": 10.01737117767334,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "大元泵业",
+          "code": "603757",
+          "consecutive": 2,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "山东威达",
+          "code": "002026",
+          "consecutive": 1,
+          "change_pct": 9.966499328613281,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "精智达",
+          "code": "688627",
+          "consecutive": 2,
+          "change_pct": 19.999038696289062,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "海川智能",
+          "code": "300720",
+          "consecutive": 1,
+          "change_pct": 19.99506950378418,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "威星智能",
+          "code": "002849",
+          "consecutive": 1,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "汽车零部",
+      "count": 21,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "华懋科技",
+        "code": "603306",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "华懋科技",
+          "code": "603306",
+          "consecutive": 2,
+          "change_pct": 9.997474670410156,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "光洋股份",
+          "code": "002708",
+          "consecutive": 2,
+          "change_pct": 10.003908157348633,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "北特科技",
+          "code": "603009",
+          "consecutive": 2,
+          "change_pct": 10.008857727050781,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "飞龙股份",
+          "code": "002536",
+          "consecutive": 2,
+          "change_pct": 9.991809844970703,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "新坐标",
+          "code": "603040",
+          "consecutive": 2,
+          "change_pct": 9.988776206970215,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "长华集团",
+          "code": "605018",
+          "consecutive": 1,
+          "change_pct": 9.968354225158691,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "兆丰股份",
+          "code": "300695",
+          "consecutive": 1,
+          "change_pct": 20.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "模塑科技",
+          "code": "000700",
+          "consecutive": 2,
+          "change_pct": 9.97304630279541,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "浙江荣泰",
+          "code": "603119",
+          "consecutive": 2,
+          "change_pct": 10.001887321472168,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "嵘泰股份",
+          "code": "605133",
+          "consecutive": 1,
+          "change_pct": 9.980806350708008,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "宁波华翔",
+          "code": "002048",
+          "consecutive": 2,
+          "change_pct": 9.977324485778809,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "日盈电子",
+          "code": "603286",
+          "consecutive": 1,
+          "change_pct": 9.998050689697266,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "雷迪克",
+          "code": "300652",
+          "consecutive": 1,
+          "change_pct": 20.006580352783203,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "万向钱潮",
+          "code": "000559",
+          "consecutive": 1,
+          "change_pct": 9.990301132202148,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "顺景科技",
+          "code": "603007",
+          "consecutive": 1,
+          "change_pct": 10.14084529876709,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "朗信电气",
+          "code": "920220",
+          "consecutive": 1,
+          "change_pct": 29.987876892089844,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "新泉股份",
+          "code": "603179",
+          "consecutive": 1,
+          "change_pct": 9.99074935913086,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "均胜电子",
+          "code": "600699",
+          "consecutive": 1,
+          "change_pct": 9.983810424804688,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "长源东谷",
+          "code": "603950",
+          "consecutive": 2,
+          "change_pct": 9.992758750915527,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "豪能股份",
+          "code": "603809",
+          "consecutive": 1,
+          "change_pct": 10.012360572814941,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "斯菱智驱",
+          "code": "301550",
+          "consecutive": 1,
+          "change_pct": 20.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "半导体",
+      "count": 14,
+      "max_consecutive": 3,
+      "leader": {
+        "name": "三佳科技",
+        "code": "600520",
+        "consecutive": 3
+      },
+      "stocks": [
+        {
+          "name": "三佳科技",
+          "code": "600520",
+          "consecutive": 3,
+          "change_pct": 10.013592720031738,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "金海通",
+          "code": "603061",
+          "consecutive": 2,
+          "change_pct": 10.00157356262207,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "康强电子",
+          "code": "002119",
+          "consecutive": 2,
+          "change_pct": 9.988962173461914,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "华海诚科",
+          "code": "688535",
+          "consecutive": 2,
+          "change_pct": 20.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "雅克科技",
+          "code": "002409",
+          "consecutive": 2,
+          "change_pct": 9.995009422302246,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "先导基电",
+          "code": "600641",
+          "consecutive": 2,
+          "change_pct": 10.014410018920898,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "瑞芯微",
+          "code": "603893",
+          "consecutive": 2,
+          "change_pct": 9.999055862426758,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "长电科技",
+          "code": "600584",
+          "consecutive": 2,
+          "change_pct": 10.003803253173828,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "立昂微",
+          "code": "605358",
+          "consecutive": 2,
+          "change_pct": 10.01108169555664,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "德明利",
+          "code": "001309",
+          "consecutive": 2,
+          "change_pct": 9.998270034790039,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "北方华创",
+          "code": "002371",
+          "consecutive": 2,
+          "change_pct": 10.00037956237793,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "兆易创新",
+          "code": "603986",
+          "consecutive": 2,
+          "change_pct": 9.998159408569336,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "通富微电",
+          "code": "002156",
+          "consecutive": 2,
+          "change_pct": 9.992524147033691,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "盛合晶微",
+          "code": "688820",
+          "consecutive": 2,
+          "change_pct": 19.996702194213867,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "IT服务Ⅱ",
+      "count": 12,
+      "max_consecutive": 3,
+      "leader": {
+        "name": "常山北明",
+        "code": "000158",
+        "consecutive": 3
+      },
+      "stocks": [
+        {
+          "name": "常山北明",
+          "code": "000158",
+          "consecutive": 3,
+          "change_pct": 10.019646644592285,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "荣联科技",
+          "code": "002642",
+          "consecutive": 2,
+          "change_pct": 10.043667793273926,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "华胜天成",
+          "code": "600410",
+          "consecutive": 2,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "大位科技",
+          "code": "600589",
+          "consecutive": 2,
+          "change_pct": 9.949409484863281,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "云鼎科技",
+          "code": "000409",
+          "consecutive": 2,
+          "change_pct": 9.975369453430176,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "神州数码",
+          "code": "000034",
+          "consecutive": 2,
+          "change_pct": 10.023419380187988,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "慧博云通",
+          "code": "301316",
+          "consecutive": 2,
+          "change_pct": 20.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "太极股份",
+          "code": "002368",
+          "consecutive": 2,
+          "change_pct": 10.027347564697266,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "汉鑫科技",
+          "code": "920092",
+          "consecutive": 2,
+          "change_pct": 29.971534729003906,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "浙大网新",
+          "code": "600797",
+          "consecutive": 2,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "南威软件",
+          "code": "603636",
+          "consecutive": 2,
+          "change_pct": 10.013908386230469,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "润和软件",
+          "code": "300339",
+          "consecutive": 2,
+          "change_pct": 20.005765914916992,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "通信设备",
+      "count": 11,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "意华股份",
+        "code": "002897",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "意华股份",
+          "code": "002897",
+          "consecutive": 2,
+          "change_pct": 10.009160995483398,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "鼎信通讯",
+          "code": "603421",
+          "consecutive": 2,
+          "change_pct": 9.960159301757812,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "光迅科技",
+          "code": "002281",
+          "consecutive": 2,
+          "change_pct": 10.005743980407715,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "铭普光磁",
+          "code": "002902",
+          "consecutive": 1,
+          "change_pct": 10.027700424194336,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "移远通信",
+          "code": "603236",
+          "consecutive": 2,
+          "change_pct": 10.005837440490723,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "长飞光纤",
+          "code": "601869",
+          "consecutive": 2,
+          "change_pct": 9.998193740844727,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "通宇通讯",
+          "code": "002792",
+          "consecutive": 1,
+          "change_pct": 10.022172927856445,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "中瓷电子",
+          "code": "003031",
+          "consecutive": 2,
+          "change_pct": 9.998709678649902,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "亨通光电",
+          "code": "600487",
+          "consecutive": 2,
+          "change_pct": 9.992132186889648,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "永鼎股份",
+          "code": "600105",
+          "consecutive": 2,
+          "change_pct": 10.009532928466797,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "烽火通信",
+          "code": "600498",
+          "consecutive": 2,
+          "change_pct": 10.011000633239746,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "自动化设",
+      "count": 11,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "科瑞技术",
+        "code": "002957",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "拓斯达",
+          "code": "300607",
+          "consecutive": 1,
+          "change_pct": 20.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "科瑞技术",
+          "code": "002957",
+          "consecutive": 2,
+          "change_pct": 10.008554458618164,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "凯迪股份",
+          "code": "605288",
+          "consecutive": 1,
+          "change_pct": 9.994665145874023,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "博杰股份",
+          "code": "002975",
+          "consecutive": 2,
+          "change_pct": 9.99421501159668,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "埃斯顿",
+          "code": "002747",
+          "consecutive": 1,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "大族激光",
+          "code": "002008",
+          "consecutive": 2,
+          "change_pct": 9.995800018310547,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "华工科技",
+          "code": "000988",
+          "consecutive": 2,
+          "change_pct": 9.996899604797363,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "雷赛智能",
+          "code": "002979",
+          "consecutive": 2,
+          "change_pct": 9.993552207946777,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "赛腾股份",
+          "code": "603283",
+          "consecutive": 2,
+          "change_pct": 10.01293659210205,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "田中精机",
+          "code": "300461",
+          "consecutive": 2,
+          "change_pct": 20.005428314208984,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "鼎智科技",
+          "code": "920593",
+          "consecutive": 1,
+          "change_pct": 29.93539047241211,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "专用设备",
+      "count": 10,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "威派格",
+        "code": "603956",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "威派格",
+          "code": "603956",
+          "consecutive": 2,
+          "change_pct": 10.077519416809082,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "金自天正",
+          "code": "600560",
+          "consecutive": 1,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "卓郎智能",
+          "code": "600545",
+          "consecutive": 1,
+          "change_pct": 9.926470756530762,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "中坚科技",
+          "code": "002779",
+          "consecutive": 2,
+          "change_pct": 9.995835304260254,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "杰克科技",
+          "code": "603337",
+          "consecutive": 2,
+          "change_pct": 9.992049217224121,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "林州重机",
+          "code": "002535",
+          "consecutive": 1,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "英维克",
+          "code": "002837",
+          "consecutive": 2,
+          "change_pct": 9.98810863494873,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "凯达重工",
+          "code": "920025",
+          "consecutive": 1,
+          "change_pct": 29.974159240722656,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "华依科技",
+          "code": "688071",
+          "consecutive": 1,
+          "change_pct": 20.005998611450195,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "快意电梯",
+          "code": "002774",
+          "consecutive": 1,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "计算机设",
+      "count": 9,
+      "max_consecutive": 4,
+      "leader": {
+        "name": "证通电子",
+        "code": "002197",
+        "consecutive": 4
+      },
+      "stocks": [
+        {
+          "name": "证通电子",
+          "code": "002197",
+          "consecutive": 4,
+          "change_pct": 10.051546096801758,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "恒为科技",
+          "code": "603496",
+          "consecutive": 2,
+          "change_pct": 10.015897750854492,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "三未信安",
+          "code": "688489",
+          "consecutive": 1,
+          "change_pct": 19.98219871520996,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "智微智能",
+          "code": "001339",
+          "consecutive": 2,
+          "change_pct": 9.996331214904785,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "盛视科技",
+          "code": "002990",
+          "consecutive": 2,
+          "change_pct": 9.98727798461914,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "卡莱特",
+          "code": "301391",
+          "consecutive": 2,
+          "change_pct": 20.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "电科网安",
+          "code": "002268",
+          "consecutive": 1,
+          "change_pct": 10.024450302124023,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "力鼎光电",
+          "code": "605118",
+          "consecutive": 2,
+          "change_pct": 10.021505355834961,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "淳中科技",
+          "code": "603516",
+          "consecutive": 1,
+          "change_pct": 10.004142761230469,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "软件开发",
+      "count": 8,
+      "max_consecutive": 3,
+      "leader": {
+        "name": "拓维信息",
+        "code": "002261",
+        "consecutive": 3
+      },
+      "stocks": [
+        {
+          "name": "拓维信息",
+          "code": "002261",
+          "consecutive": 3,
+          "change_pct": 10.017345428466797,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "天源迪科",
+          "code": "300047",
+          "consecutive": 2,
+          "change_pct": 20.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "法本信息",
+          "code": "300925",
+          "consecutive": 2,
+          "change_pct": 19.984973907470703,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "格尔软件",
+          "code": "603232",
+          "consecutive": 1,
+          "change_pct": 9.968847274780273,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "科蓝软件",
+          "code": "300663",
+          "consecutive": 2,
+          "change_pct": 20.030120849609375,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "吉大正元",
+          "code": "003029",
+          "consecutive": 1,
+          "change_pct": 9.980172157287598,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "麦迪科技",
+          "code": "603990",
+          "consecutive": 2,
+          "change_pct": 9.989429473876953,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "丝路视觉",
+          "code": "300556",
+          "consecutive": 1,
+          "change_pct": 19.980924606323242,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "元件",
+      "count": 7,
+      "max_consecutive": 3,
+      "leader": {
+        "name": "骏亚科技",
+        "code": "603386",
+        "consecutive": 3
+      },
+      "stocks": [
+        {
+          "name": "骏亚科技",
+          "code": "603386",
+          "consecutive": 3,
+          "change_pct": 10.01878547668457,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "华正新材",
+          "code": "603186",
+          "consecutive": 2,
+          "change_pct": 10.003992080688477,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "兴森科技",
+          "code": "002436",
+          "consecutive": 2,
+          "change_pct": 9.996213912963867,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "江海股份",
+          "code": "002484",
+          "consecutive": 2,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "深南电路",
+          "code": "002916",
+          "consecutive": 2,
+          "change_pct": 9.999110221862793,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "东山精密",
+          "code": "002384",
+          "consecutive": 2,
+          "change_pct": 10.00376033782959,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "生益科技",
+          "code": "600183",
+          "consecutive": 2,
+          "change_pct": 9.994120597839355,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "化学制品",
+      "count": 7,
+      "max_consecutive": 3,
+      "leader": {
+        "name": "鹿山新材",
+        "code": "603051",
+        "consecutive": 3
+      },
+      "stocks": [
+        {
+          "name": "鹿山新材",
+          "code": "603051",
+          "consecutive": 3,
+          "change_pct": 10.016695022583008,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "保利联合",
+          "code": "002037",
+          "consecutive": 1,
+          "change_pct": 10.047096252441406,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "阿拉丁",
+          "code": "688179",
+          "consecutive": 1,
+          "change_pct": 20.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "蔚蓝生物",
+          "code": "603739",
+          "consecutive": 2,
+          "change_pct": 9.982638359069824,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "和远气体",
+          "code": "002971",
+          "consecutive": 2,
+          "change_pct": 9.98719596862793,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "晶华新材",
+          "code": "603683",
+          "consecutive": 2,
+          "change_pct": 10.007524490356445,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "宁科生物",
+          "code": "600165",
+          "consecutive": 1,
+          "change_pct": 9.920635223388672,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "消费电子",
+      "count": 6,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "胜蓝股份",
+        "code": "300843",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "胜蓝股份",
+          "code": "300843",
+          "consecutive": 2,
+          "change_pct": 19.99781608581543,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "利通电子",
+          "code": "603629",
+          "consecutive": 2,
+          "change_pct": 10.00801944732666,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "恒铭达",
+          "code": "002947",
+          "consecutive": 2,
+          "change_pct": 10.004708290100098,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "科森科技",
+          "code": "603626",
+          "consecutive": 2,
+          "change_pct": 10.00772762298584,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "长盈精密",
+          "code": "300115",
+          "consecutive": 1,
+          "change_pct": 20.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "可川科技",
+          "code": "603052",
+          "consecutive": 2,
+          "change_pct": 10.012399673461914,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "光学光电",
+      "count": 4,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "福晶科技",
+        "code": "002222",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "福晶科技",
+          "code": "002222",
+          "consecutive": 2,
+          "change_pct": 10.010537147521973,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "永新光学",
+          "code": "603297",
+          "consecutive": 2,
+          "change_pct": 9.995847702026367,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "腾景科技",
+          "code": "688195",
+          "consecutive": 2,
+          "change_pct": 20.001953125,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "沃格光电",
+          "code": "603773",
+          "consecutive": 2,
+          "change_pct": 9.993979454040527,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "电网设备",
+      "count": 4,
+      "max_consecutive": 3,
+      "leader": {
+        "name": "中电鑫龙",
+        "code": "002298",
+        "consecutive": 3
+      },
+      "stocks": [
+        {
+          "name": "中电鑫龙",
+          "code": "002298",
+          "consecutive": 3,
+          "change_pct": 10.051546096801758,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "长园集团",
+          "code": "600525",
+          "consecutive": 1,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "维通利",
+          "code": "001393",
+          "consecutive": 2,
+          "change_pct": 10.008505821228027,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "三晖电气",
+          "code": "002857",
+          "consecutive": 1,
+          "change_pct": 10.022953033447266,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "军工电子",
+      "count": 4,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "智明达",
+        "code": "688636",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "智明达",
+          "code": "688636",
+          "consecutive": 2,
+          "change_pct": 19.98892593383789,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "奥普光电",
+          "code": "002338",
+          "consecutive": 2,
+          "change_pct": 9.994416236877441,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "航天电器",
+          "code": "002025",
+          "consecutive": 2,
+          "change_pct": 10.007238388061523,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "华丰科技",
+          "code": "688629",
+          "consecutive": 2,
+          "change_pct": 20.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "电机Ⅱ",
+      "count": 4,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "兆威机电",
+        "code": "003021",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "兆威机电",
+          "code": "003021",
+          "consecutive": 2,
+          "change_pct": 10.001200675964355,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "科力尔",
+          "code": "002892",
+          "consecutive": 1,
+          "change_pct": 10.0578031539917,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "佳电股份",
+          "code": "000922",
+          "consecutive": 1,
+          "change_pct": 10.055248260498047,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "鸣志电器",
+          "code": "603728",
+          "consecutive": 1,
+          "change_pct": 9.996088027954102,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "通信服务",
+      "count": 3,
+      "max_consecutive": 3,
+      "leader": {
+        "name": "中嘉博创",
+        "code": "000889",
+        "consecutive": 3
+      },
+      "stocks": [
+        {
+          "name": "中嘉博创",
+          "code": "000889",
+          "consecutive": 3,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "中贝通信",
+          "code": "603220",
+          "consecutive": 2,
+          "change_pct": 10.032787322998047,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "润建股份",
+          "code": "002929",
+          "consecutive": 2,
+          "change_pct": 9.994039535522461,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "装修装饰",
+      "count": 3,
+      "max_consecutive": 5,
+      "leader": {
+        "name": "全筑股份",
+        "code": "603030",
+        "consecutive": 5
+      },
+      "stocks": [
+        {
+          "name": "全筑股份",
+          "code": "603030",
+          "consecutive": 5,
+          "change_pct": 10.126582145690918,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "金 螳 螂",
+          "code": "002081",
+          "consecutive": 3,
+          "change_pct": 9.95850658416748,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "德才股份",
+          "code": "605287",
+          "consecutive": 1,
+          "change_pct": 10.011185646057129,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "专业工程",
+      "count": 3,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "时空科技",
+        "code": "605178",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "时空科技",
+          "code": "605178",
+          "consecutive": 2,
+          "change_pct": 10.002083778381348,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "圣晖集成",
+          "code": "603163",
+          "consecutive": 2,
+          "change_pct": 10.007440567016602,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "亚翔集成",
+          "code": "603929",
+          "consecutive": 2,
+          "change_pct": 9.997576713562012,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "化学原料",
+      "count": 3,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "新金路",
+        "code": "000510",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "新金路",
+          "code": "000510",
+          "consecutive": 2,
+          "change_pct": 9.98719596862793,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "三祥新材",
+          "code": "603663",
+          "consecutive": 2,
+          "change_pct": 9.992486953735352,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "红星发展",
+          "code": "600367",
+          "consecutive": 1,
+          "change_pct": 9.990917205810547,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "物流",
+      "count": 2,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "宏川智慧",
+        "code": "002930",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "宏川智慧",
+          "code": "002930",
+          "consecutive": 2,
+          "change_pct": 10.029940605163574,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "海晨股份",
+          "code": "300873",
+          "consecutive": 1,
+          "change_pct": 20.018535614013672,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "服装家纺",
+      "count": 2,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "天创股份",
+        "code": "603608",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "天创股份",
+          "code": "603608",
+          "consecutive": 2,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "中胤科技",
+          "code": "300901",
+          "consecutive": 1,
+          "change_pct": 19.969627380371094,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "其他电子",
+      "count": 2,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "深圳华强",
+        "code": "000062",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "深圳华强",
+          "code": "000062",
+          "consecutive": 2,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "旭光电子",
+          "code": "600353",
+          "consecutive": 2,
+          "change_pct": 10.01220989227295,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "家电零部",
+      "count": 2,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "海立股份",
+        "code": "600619",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "海立股份",
+          "code": "600619",
+          "consecutive": 2,
+          "change_pct": 10.020732879638672,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "禾盛新材",
+          "code": "002290",
+          "consecutive": 2,
+          "change_pct": 10.014347076416016,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "化学制药",
+      "count": 2,
+      "max_consecutive": 5,
+      "leader": {
+        "name": "天圣制药",
+        "code": "002872",
+        "consecutive": 5
+      },
+      "stocks": [
+        {
+          "name": "通化金马",
+          "code": "000766",
+          "consecutive": 2,
+          "change_pct": 9.990485191345215,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "天圣制药",
+          "code": "002872",
+          "consecutive": 5,
+          "change_pct": 10.011641502380371,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "广告营销",
+      "count": 2,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "三人行",
+        "code": "605168",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "三人行",
+          "code": "605168",
+          "consecutive": 2,
+          "change_pct": 9.99725341796875,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "智度股份",
+          "code": "000676",
+          "consecutive": 1,
+          "change_pct": 10.06289291381836,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "轨交设备",
+      "count": 2,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "九州一轨",
+        "code": "688485",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "祥和实业",
+          "code": "603500",
+          "consecutive": 1,
+          "change_pct": 9.968521118164062,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "九州一轨",
+          "code": "688485",
+          "consecutive": 2,
+          "change_pct": 20.005643844604492,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "小家电",
+      "count": 2,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "爱仕达",
+        "code": "002403",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "爱仕达",
+          "code": "002403",
+          "consecutive": 2,
+          "change_pct": 9.979839324951172,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "九阳股份",
+          "code": "002242",
+          "consecutive": 1,
+          "change_pct": 10.011861801147461,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "农化制品",
+      "count": 2,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "利民股份",
+        "code": "002734",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "利民股份",
+          "code": "002734",
+          "consecutive": 1,
+          "change_pct": 10.032362937927246,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "四川美丰",
+          "code": "000731",
+          "consecutive": 1,
+          "change_pct": 9.965035438537598,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "照明设备",
+      "count": 2,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "小崧股份",
+        "code": "002723",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "小崧股份",
+          "code": "002723",
+          "consecutive": 2,
+          "change_pct": 10.035842895507812,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "得邦照明",
+          "code": "603303",
+          "consecutive": 2,
+          "change_pct": 9.981684684753418,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "电力",
+      "count": 2,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "芯能科技",
+        "code": "603105",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "芯能科技",
+          "code": "603105",
+          "consecutive": 1,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "京运通",
+          "code": "601908",
+          "consecutive": 1,
+          "change_pct": 10.0401611328125,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "塑料",
+      "count": 2,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "东材科技",
+        "code": "601208",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "海正生材",
+          "code": "688203",
+          "consecutive": 1,
+          "change_pct": 19.97455596923828,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "东材科技",
+          "code": "601208",
+          "consecutive": 2,
+          "change_pct": 9.989410400390625,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "影视院线",
+      "count": 2,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "上海电影",
+        "code": "601595",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "上海电影",
+          "code": "601595",
+          "consecutive": 1,
+          "change_pct": 10.012836456298828,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "金逸影视",
+          "code": "002905",
+          "consecutive": 1,
+          "change_pct": 9.975369453430176,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "金属新材",
+      "count": 2,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "博迁新材",
+        "code": "605376",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "博迁新材",
+          "code": "605376",
+          "consecutive": 2,
+          "change_pct": 10.003091812133789,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "江南新材",
+          "code": "603124",
+          "consecutive": 2,
+          "change_pct": 9.99705982208252,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "电子化学",
+      "count": 2,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "天通股份",
+        "code": "600330",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "天通股份",
+          "code": "600330",
+          "consecutive": 2,
+          "change_pct": 10.013812065124512,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "嘉德利",
+          "code": "603435",
+          "consecutive": 1,
+          "change_pct": 9.993715286254883,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "家居用品",
+      "count": 2,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "德尔未来",
+        "code": "002631",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "菲林格尔",
+          "code": "603226",
+          "consecutive": 1,
+          "change_pct": 9.995306968688965,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "德尔未来",
+          "code": "002631",
+          "consecutive": 2,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "一般零售",
+      "count": 1,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "海宁皮城",
+        "code": "002344",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "海宁皮城",
+          "code": "002344",
+          "consecutive": 2,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "专业服务",
+      "count": 1,
+      "max_consecutive": 3,
+      "leader": {
+        "name": "安邦护卫",
+        "code": "603373",
+        "consecutive": 3
+      },
+      "stocks": [
+        {
+          "name": "安邦护卫",
+          "code": "603373",
+          "consecutive": 3,
+          "change_pct": 10.008316993713379,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "食品加工",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "青海春天",
+        "code": "600381",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "青海春天",
+          "code": "600381",
+          "consecutive": 1,
+          "change_pct": 9.895833969116211,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "燃气Ⅱ",
+      "count": 1,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "新疆火炬",
+        "code": "603080",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "新疆火炬",
+          "code": "603080",
+          "consecutive": 2,
+          "change_pct": 9.976387023925781,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "饰品",
+      "count": 1,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "飞亚达",
+        "code": "000026",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "飞亚达",
+          "code": "000026",
+          "consecutive": 2,
+          "change_pct": 10.018298149108887,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "出版",
+      "count": 1,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "新华传媒",
+        "code": "600825",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "新华传媒",
+          "code": "600825",
+          "consecutive": 2,
+          "change_pct": 10.032362937927246,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "摩托车及",
+      "count": 1,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "征和工业",
+        "code": "003033",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "征和工业",
+          "code": "003033",
+          "consecutive": 2,
+          "change_pct": 9.994280815124512,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "基础建设",
+      "count": 1,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "灵动股份",
+        "code": "603955",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "灵动股份",
+          "code": "603955",
+          "consecutive": 2,
+          "change_pct": 10.007097244262695,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "休闲食品",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "黑芝麻",
+        "code": "000716",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "黑芝麻",
+          "code": "000716",
+          "consecutive": 1,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "房地产开",
+      "count": 1,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "万通发展",
+        "code": "600246",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "万通发展",
+          "code": "600246",
+          "consecutive": 2,
+          "change_pct": 9.989142417907715,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "黑色家电",
+      "count": 1,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "四川长虹",
+        "code": "600839",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "四川长虹",
+          "code": "600839",
+          "consecutive": 2,
+          "change_pct": 9.954751014709473,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "包装印刷",
+      "count": 1,
+      "max_consecutive": 3,
+      "leader": {
+        "name": "顺灏股份",
+        "code": "002565",
+        "consecutive": 3
+      },
+      "stocks": [
+        {
+          "name": "顺灏股份",
+          "code": "002565",
+          "consecutive": 3,
+          "change_pct": 10.032362937927246,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "中药Ⅱ",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "太龙药业",
+        "code": "600222",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "太龙药业",
+          "code": "600222",
+          "consecutive": 1,
+          "change_pct": 10.073260307312012,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "装修建材",
+      "count": 1,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "万里石",
+        "code": "002785",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "万里石",
+          "code": "002785",
+          "consecutive": 2,
+          "change_pct": 10.010960578918457,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "医疗器械",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "南卫股份",
+        "code": "603880",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "南卫股份",
+          "code": "603880",
+          "consecutive": 1,
+          "change_pct": 10.09009075164795,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "环境治理",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "福龙马",
+        "code": "603686",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "福龙马",
+          "code": "603686",
+          "consecutive": 1,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "游戏Ⅱ",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "文投控股",
+        "code": "600715",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "文投控股",
+          "code": "600715",
+          "consecutive": 1,
+          "change_pct": 10.181818008422852,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "教育",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "创业黑马",
+        "code": "300688",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "创业黑马",
+          "code": "300688",
+          "consecutive": 1,
+          "change_pct": 20.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "数字媒体",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "凡拓数创",
+        "code": "301313",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "凡拓数创",
+          "code": "301313",
+          "consecutive": 1,
+          "change_pct": 20.002498626708984,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "橡胶",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "元创股份",
+        "code": "001325",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "元创股份",
+          "code": "001325",
+          "consecutive": 1,
+          "change_pct": 10.01263427734375,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "工程机械",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "永达股份",
+        "code": "001239",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "永达股份",
+          "code": "001239",
+          "consecutive": 1,
+          "change_pct": 9.989909172058105,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "玻璃玻纤",
+      "count": 1,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "宏和科技",
+        "code": "603256",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "宏和科技",
+          "code": "603256",
+          "consecutive": 2,
+          "change_pct": 10.004257202148438,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "小金属",
+      "count": 1,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "东方钽业",
+        "code": "000962",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "东方钽业",
+          "code": "000962",
+          "consecutive": 2,
+          "change_pct": 9.990455627441406,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "贸易Ⅱ",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "中成股份",
+        "code": "000151",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "中成股份",
+          "code": "000151",
+          "consecutive": 1,
+          "change_pct": 9.964412689208984,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "种植业",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "万向德农",
+        "code": "600371",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "万向德农",
+          "code": "600371",
+          "consecutive": 1,
+          "change_pct": 10.035842895507812,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "渔业",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "好当家",
+        "code": "600467",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "好当家",
+          "code": "600467",
+          "consecutive": 1,
+          "change_pct": 10.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "光伏设备",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "正泰电源",
+        "code": "002150",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "正泰电源",
+          "code": "002150",
+          "consecutive": 1,
+          "change_pct": 10.012063026428223,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "调味发酵",
+      "count": 1,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "莲花控股",
+        "code": "600186",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "莲花控股",
+          "code": "600186",
+          "consecutive": 2,
+          "change_pct": 9.989593505859375,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    }
+  ],
+  "date": "2026-11-30"
+}
