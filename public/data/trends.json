@@ -678,5 +678,13 @@
     "up_count": 5382,
     "down_count": 181,
     "total_turnover": 20172.82
+  },
+  {
+    "date": "2026-12-02",
+    "limit_up_count": 66,
+    "limit_down_count": 5,
+    "up_count": 5382,
+    "down_count": 181,
+    "total_turnover": 20172.82
   }
 ]
