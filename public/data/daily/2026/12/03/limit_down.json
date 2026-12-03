@@ -1,0 +1,183 @@
+{
+  "total_count": 15,
+  "sectors": [
+    {
+      "sector": "汽车零部",
+      "count": 4,
+      "stocks": [
+        {
+          "name": "长华集团",
+          "code": "605018",
+          "change_pct": -10.00758171081543,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "襄阳轴承",
+          "code": "000678",
+          "change_pct": -10.0,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "克来机电",
+          "code": "603960",
+          "change_pct": -9.977924346923828,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "光洋股份",
+          "code": "002708",
+          "change_pct": -9.989770889282227,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "游戏Ⅱ",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "文投控股",
+          "code": "600715",
+          "change_pct": -10.144927024841309,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "化学制品",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "蔚蓝生物",
+          "code": "603739",
+          "change_pct": -9.970888137817383,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "一般零售",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "杭州解百",
+          "code": "600814",
+          "change_pct": -10.0,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "环保设备",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "盛剑科技",
+          "code": "603324",
+          "change_pct": -10.0,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "包装印刷",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "大胜达",
+          "code": "603687",
+          "change_pct": -9.980928421020508,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "化学制药",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "天圣制药",
+          "code": "002872",
+          "change_pct": -10.0,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "元件",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "中京电子",
+          "code": "002579",
+          "change_pct": -10.013410568237305,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "通用设备",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "汇洲智能",
+          "code": "002122",
+          "change_pct": -10.0,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "通信服务",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "中嘉博创",
+          "code": "000889",
+          "change_pct": -9.960159301757812,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "IT服务Ⅱ",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "真视通",
+          "code": "002771",
+          "change_pct": -9.973752975463867,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "小家电",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "九阳股份",
+          "code": "002242",
+          "change_pct": -10.0,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-03"
+}
