@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "indices": [
     {
       "name": "上证指数",
@@ -41,9 +41,9 @@
     "label": "中性",
     "description": "市场多空力量均衡",
     "factors": {
-      "limit_up_down_ratio": 0.65,
-      "limit_up_down_signal": "cold",
-      "max_consecutive": 3,
+      "limit_up_down_ratio": 1.21,
+      "limit_up_down_signal": "neutral",
+      "max_consecutive": 4,
       "max_consecutive_signal": "neutral",
       "up_down_ratio": 29.73,
       "up_down_signal": "hot"
