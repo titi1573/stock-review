@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "indices": [
     {
       "name": "上证指数",
@@ -38,11 +38,11 @@
     "northbound_net": 0
   },
   "thermometer": {
-    "label": "中性",
-    "description": "市场多空力量均衡",
+    "label": "偏热",
+    "description": "涨停家数远超跌停，赚钱效应较强",
     "factors": {
-      "limit_up_down_ratio": 1.21,
-      "limit_up_down_signal": "neutral",
+      "limit_up_down_ratio": 27.0,
+      "limit_up_down_signal": "hot",
       "max_consecutive": 4,
       "max_consecutive_signal": "neutral",
       "up_down_ratio": 29.73,
