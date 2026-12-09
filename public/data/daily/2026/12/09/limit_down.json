@@ -1,0 +1,97 @@
+{
+  "total_count": 7,
+  "sectors": [
+    {
+      "sector": "食品加工",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "青海春天",
+          "code": "600381",
+          "change_pct": -9.931507110595703,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "燃气Ⅱ",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "德龙汇能",
+          "code": "000593",
+          "change_pct": -9.976690292358398,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "纺织制造",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "宏达高科",
+          "code": "002144",
+          "change_pct": -10.037175178527832,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "农产品加",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "保龄宝",
+          "code": "002286",
+          "change_pct": -10.019841194152832,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "家居用品",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "四通股份",
+          "code": "603838",
+          "change_pct": -9.992961883544922,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "黑色家电",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "四川长虹",
+          "code": "600839",
+          "change_pct": -10.021322250366211,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "其他电子",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "深圳华强",
+          "code": "000062",
+          "change_pct": -10.0,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-09"
+}
