@@ -1,66 +1,66 @@
 {
-  "total_count": 7,
+  "total_count": 6,
   "sectors": [
-    {
-      "sector": "食品加工",
-      "count": 1,
-      "stocks": [
-        {
-          "name": "青海春天",
-          "code": "600381",
-          "change_pct": -9.931507110595703,
-          "consecutive_down": 1,
-          "reason": "待分析"
-        }
-      ]
-    },
-    {
-      "sector": "燃气Ⅱ",
-      "count": 1,
-      "stocks": [
-        {
-          "name": "德龙汇能",
-          "code": "000593",
-          "change_pct": -9.976690292358398,
-          "consecutive_down": 1,
-          "reason": "待分析"
-        }
-      ]
-    },
-    {
-      "sector": "纺织制造",
-      "count": 1,
-      "stocks": [
-        {
-          "name": "宏达高科",
-          "code": "002144",
-          "change_pct": -10.037175178527832,
-          "consecutive_down": 1,
-          "reason": "待分析"
-        }
-      ]
-    },
     {
       "sector": "农产品加",
       "count": 1,
       "stocks": [
         {
-          "name": "保龄宝",
-          "code": "002286",
-          "change_pct": -10.019841194152832,
+          "name": "东方海洋",
+          "code": "002086",
+          "change_pct": -9.939759254455566,
           "consecutive_down": 1,
           "reason": "待分析"
         }
       ]
     },
     {
-      "sector": "家居用品",
+      "sector": "消费电子",
       "count": 1,
       "stocks": [
         {
-          "name": "四通股份",
-          "code": "603838",
-          "change_pct": -9.992961883544922,
+          "name": "捷荣技术",
+          "code": "002855",
+          "change_pct": -9.972105979919434,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "通用设备",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "川润股份",
+          "code": "002272",
+          "change_pct": -9.964158058166504,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "塑料",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "博菲电气",
+          "code": "001255",
+          "change_pct": -9.992758750915527,
+          "consecutive_down": 2,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "软件开发",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "拓维信息",
+          "code": "002261",
+          "change_pct": -9.996875762939453,
           "consecutive_down": 1,
           "reason": "待分析"
         }
@@ -73,25 +73,12 @@
         {
           "name": "四川长虹",
           "code": "600839",
-          "change_pct": -10.021322250366211,
-          "consecutive_down": 1,
-          "reason": "待分析"
-        }
-      ]
-    },
-    {
-      "sector": "其他电子",
-      "count": 1,
-      "stocks": [
-        {
-          "name": "深圳华强",
-          "code": "000062",
-          "change_pct": -10.0,
+          "change_pct": -9.942856788635254,
           "consecutive_down": 1,
           "reason": "待分析"
         }
       ]
     }
   ],
-  "date": "2026-12-11"
+  "date": "2026-12-12"
 }

@@ -1,0 +1,84 @@
+{
+  "total_count": 6,
+  "sectors": [
+    {
+      "sector": "农产品加",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "东方海洋",
+          "code": "002086",
+          "change_pct": -9.939759254455566,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "消费电子",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "捷荣技术",
+          "code": "002855",
+          "change_pct": -9.972105979919434,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "通用设备",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "川润股份",
+          "code": "002272",
+          "change_pct": -9.964158058166504,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "塑料",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "博菲电气",
+          "code": "001255",
+          "change_pct": -9.992758750915527,
+          "consecutive_down": 2,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "软件开发",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "拓维信息",
+          "code": "002261",
+          "change_pct": -9.996875762939453,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "黑色家电",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "四川长虹",
+          "code": "600839",
+          "change_pct": -9.942856788635254,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-12"
+}
