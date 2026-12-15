@@ -1,0 +1,230 @@
+{
+  "total_count": 20,
+  "sectors": [
+    {
+      "sector": "IT服务Ⅱ",
+      "count": 4,
+      "stocks": [
+        {
+          "name": "云鼎科技",
+          "code": "000409",
+          "change_pct": -9.97304630279541,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "信雅达",
+          "code": "600571",
+          "change_pct": -9.965636253356934,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "荣联科技",
+          "code": "002642",
+          "change_pct": -9.985527992248535,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "常山北明",
+          "code": "000158",
+          "change_pct": -10.007942199707031,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "通信设备",
+      "count": 2,
+      "stocks": [
+        {
+          "name": "大唐电信",
+          "code": "600198",
+          "change_pct": -10.049627304077148,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "东信和平",
+          "code": "002017",
+          "change_pct": -9.994256973266602,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "房地产开",
+      "count": 2,
+      "stocks": [
+        {
+          "name": "荣盛发展",
+          "code": "002146",
+          "change_pct": -10.112359046936035,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "金科股份",
+          "code": "000656",
+          "change_pct": -10.256410598754883,
+          "consecutive_down": 2,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "软件开发",
+      "count": 2,
+      "stocks": [
+        {
+          "name": "吉大正元",
+          "code": "003029",
+          "change_pct": -10.012360572814941,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "格尔软件",
+          "code": "603232",
+          "change_pct": -9.975903511047363,
+          "consecutive_down": 2,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "照明设备",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "海洋王",
+          "code": "002724",
+          "change_pct": -10.028929710388184,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "饮料乳品",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "一鸣食品",
+          "code": "605179",
+          "change_pct": -10.007669448852539,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "旅游及景",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "桂林旅游",
+          "code": "000978",
+          "change_pct": -9.986320495605469,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "农化制品",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "红太阳",
+          "code": "000525",
+          "change_pct": -10.016695022583008,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "白色家电",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "长虹美菱",
+          "code": "000521",
+          "change_pct": -9.953344345092773,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "通信服务",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "梦网科技",
+          "code": "002123",
+          "change_pct": -9.939393997192383,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "计算机设",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "证通电子",
+          "code": "002197",
+          "change_pct": -10.010427474975586,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "非白酒",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "会稽山",
+          "code": "601579",
+          "change_pct": -9.989335060119629,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "纺织制造",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "华升股份",
+          "code": "600156",
+          "change_pct": -9.941520690917969,
+          "consecutive_down": 2,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "工程机械",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "华东重机",
+          "code": "002685",
+          "change_pct": -10.00971794128418,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-15"
+}

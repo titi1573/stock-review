@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-15",
   "indices": [
     {
       "name": "上证指数",
@@ -41,8 +41,8 @@
     "label": "偏热",
     "description": "涨停家数远超跌停，赚钱效应较强",
     "factors": {
-      "limit_up_down_ratio": 9.5,
-      "limit_up_down_signal": "hot",
+      "limit_up_down_ratio": 1.5,
+      "limit_up_down_signal": "neutral",
       "max_consecutive": 5,
       "max_consecutive_signal": "hot",
       "up_down_ratio": 29.73,
