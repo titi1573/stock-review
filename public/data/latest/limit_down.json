@@ -1,55 +1,41 @@
 {
-  "total_count": 20,
+  "total_count": 13,
   "sectors": [
     {
       "sector": "IT服务Ⅱ",
-      "count": 4,
+      "count": 2,
       "stocks": [
         {
-          "name": "云鼎科技",
-          "code": "000409",
-          "change_pct": -9.97304630279541,
-          "consecutive_down": 1,
-          "reason": "待分析"
-        },
-        {
-          "name": "信雅达",
-          "code": "600571",
-          "change_pct": -9.965636253356934,
+          "name": "神州信息",
+          "code": "000555",
+          "change_pct": -9.964158058166504,
           "consecutive_down": 1,
           "reason": "待分析"
         },
         {
           "name": "荣联科技",
           "code": "002642",
-          "change_pct": -9.985527992248535,
-          "consecutive_down": 1,
-          "reason": "待分析"
-        },
-        {
-          "name": "常山北明",
-          "code": "000158",
-          "change_pct": -10.007942199707031,
-          "consecutive_down": 1,
+          "change_pct": -9.967845916748047,
+          "consecutive_down": 2,
           "reason": "待分析"
         }
       ]
     },
     {
-      "sector": "通信设备",
+      "sector": "一般零售",
       "count": 2,
       "stocks": [
         {
-          "name": "大唐电信",
-          "code": "600198",
-          "change_pct": -10.049627304077148,
+          "name": "南宁百货",
+          "code": "600712",
+          "change_pct": -9.963768005371094,
           "consecutive_down": 1,
           "reason": "待分析"
         },
         {
-          "name": "东信和平",
-          "code": "002017",
-          "change_pct": -9.994256973266602,
+          "name": "国芳集团",
+          "code": "601086",
+          "change_pct": -9.991532325744629,
           "consecutive_down": 1,
           "reason": "待分析"
         }
@@ -60,63 +46,43 @@
       "count": 2,
       "stocks": [
         {
-          "name": "荣盛发展",
-          "code": "002146",
-          "change_pct": -10.112359046936035,
+          "name": "卧龙新能",
+          "code": "600173",
+          "change_pct": -9.981851577758789,
           "consecutive_down": 1,
           "reason": "待分析"
         },
         {
           "name": "金科股份",
           "code": "000656",
-          "change_pct": -10.256410598754883,
-          "consecutive_down": 2,
+          "change_pct": -10.0,
+          "consecutive_down": 3,
           "reason": "待分析"
         }
       ]
     },
     {
-      "sector": "软件开发",
-      "count": 2,
-      "stocks": [
-        {
-          "name": "吉大正元",
-          "code": "003029",
-          "change_pct": -10.012360572814941,
-          "consecutive_down": 1,
-          "reason": "待分析"
-        },
-        {
-          "name": "格尔软件",
-          "code": "603232",
-          "change_pct": -9.975903511047363,
-          "consecutive_down": 2,
-          "reason": "待分析"
-        }
-      ]
-    },
-    {
-      "sector": "照明设备",
+      "sector": "装修装饰",
       "count": 1,
       "stocks": [
         {
-          "name": "海洋王",
-          "code": "002724",
-          "change_pct": -10.028929710388184,
+          "name": "恒尚节能",
+          "code": "603137",
+          "change_pct": -10.026211738586426,
           "consecutive_down": 1,
           "reason": "待分析"
         }
       ]
     },
     {
-      "sector": "饮料乳品",
+      "sector": "通用设备",
       "count": 1,
       "stocks": [
         {
-          "name": "一鸣食品",
-          "code": "605179",
-          "change_pct": -10.007669448852539,
-          "consecutive_down": 1,
+          "name": "冰山冷热",
+          "code": "000530",
+          "change_pct": -10.024252891540527,
+          "consecutive_down": 2,
           "reason": "待分析"
         }
       ]
@@ -126,88 +92,49 @@
       "count": 1,
       "stocks": [
         {
-          "name": "桂林旅游",
-          "code": "000978",
-          "change_pct": -9.986320495605469,
+          "name": "峨眉山Ａ",
+          "code": "000888",
+          "change_pct": -9.98743724822998,
           "consecutive_down": 1,
           "reason": "待分析"
         }
       ]
     },
     {
-      "sector": "农化制品",
+      "sector": "酒店餐饮",
       "count": 1,
       "stocks": [
         {
-          "name": "红太阳",
-          "code": "000525",
-          "change_pct": -10.016695022583008,
+          "name": "西安饮食",
+          "code": "000721",
+          "change_pct": -10.03009033203125,
           "consecutive_down": 1,
           "reason": "待分析"
         }
       ]
     },
     {
-      "sector": "白色家电",
+      "sector": "电力",
       "count": 1,
       "stocks": [
         {
-          "name": "长虹美菱",
-          "code": "000521",
-          "change_pct": -9.953344345092773,
+          "name": "协鑫能科",
+          "code": "002015",
+          "change_pct": -9.973285675048828,
           "consecutive_down": 1,
           "reason": "待分析"
         }
       ]
     },
     {
-      "sector": "通信服务",
+      "sector": "光伏设备",
       "count": 1,
       "stocks": [
         {
-          "name": "梦网科技",
-          "code": "002123",
-          "change_pct": -9.939393997192383,
+          "name": "协鑫集成",
+          "code": "002506",
+          "change_pct": -9.950248718261719,
           "consecutive_down": 1,
-          "reason": "待分析"
-        }
-      ]
-    },
-    {
-      "sector": "计算机设",
-      "count": 1,
-      "stocks": [
-        {
-          "name": "证通电子",
-          "code": "002197",
-          "change_pct": -10.010427474975586,
-          "consecutive_down": 1,
-          "reason": "待分析"
-        }
-      ]
-    },
-    {
-      "sector": "非白酒",
-      "count": 1,
-      "stocks": [
-        {
-          "name": "会稽山",
-          "code": "601579",
-          "change_pct": -9.989335060119629,
-          "consecutive_down": 1,
-          "reason": "待分析"
-        }
-      ]
-    },
-    {
-      "sector": "纺织制造",
-      "count": 1,
-      "stocks": [
-        {
-          "name": "华升股份",
-          "code": "600156",
-          "change_pct": -9.941520690917969,
-          "consecutive_down": 2,
           "reason": "待分析"
         }
       ]
@@ -219,12 +146,12 @@
         {
           "name": "华东重机",
           "code": "002685",
-          "change_pct": -10.00971794128418,
-          "consecutive_down": 1,
+          "change_pct": -10.043196678161621,
+          "consecutive_down": 2,
           "reason": "待分析"
         }
       ]
     }
   ],
-  "date": "2026-12-15"
+  "date": "2026-12-16"
 }

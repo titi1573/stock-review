@@ -1,0 +1,157 @@
+{
+  "total_count": 13,
+  "sectors": [
+    {
+      "sector": "IT服务Ⅱ",
+      "count": 2,
+      "stocks": [
+        {
+          "name": "神州信息",
+          "code": "000555",
+          "change_pct": -9.964158058166504,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "荣联科技",
+          "code": "002642",
+          "change_pct": -9.967845916748047,
+          "consecutive_down": 2,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "一般零售",
+      "count": 2,
+      "stocks": [
+        {
+          "name": "南宁百货",
+          "code": "600712",
+          "change_pct": -9.963768005371094,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "国芳集团",
+          "code": "601086",
+          "change_pct": -9.991532325744629,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "房地产开",
+      "count": 2,
+      "stocks": [
+        {
+          "name": "卧龙新能",
+          "code": "600173",
+          "change_pct": -9.981851577758789,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "金科股份",
+          "code": "000656",
+          "change_pct": -10.0,
+          "consecutive_down": 3,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "装修装饰",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "恒尚节能",
+          "code": "603137",
+          "change_pct": -10.026211738586426,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "通用设备",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "冰山冷热",
+          "code": "000530",
+          "change_pct": -10.024252891540527,
+          "consecutive_down": 2,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "旅游及景",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "峨眉山Ａ",
+          "code": "000888",
+          "change_pct": -9.98743724822998,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "酒店餐饮",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "西安饮食",
+          "code": "000721",
+          "change_pct": -10.03009033203125,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "电力",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "协鑫能科",
+          "code": "002015",
+          "change_pct": -9.973285675048828,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "光伏设备",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "协鑫集成",
+          "code": "002506",
+          "change_pct": -9.950248718261719,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "工程机械",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "华东重机",
+          "code": "002685",
+          "change_pct": -10.043196678161621,
+          "consecutive_down": 2,
+          "reason": "待分析"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-16"
+}
