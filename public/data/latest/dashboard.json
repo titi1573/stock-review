@@ -41,7 +41,7 @@
     "label": "中性",
     "description": "市场多空力量均衡",
     "factors": {
-      "limit_up_down_ratio": 2.23,
+      "limit_up_down_ratio": 1.28,
       "limit_up_down_signal": "neutral",
       "max_consecutive": 3,
       "max_consecutive_signal": "neutral",

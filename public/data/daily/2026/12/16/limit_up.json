@@ -1,89 +1,37 @@
 {
-  "total_count": 29,
+  "total_count": 32,
   "sectors": [
     {
-      "sector": "半导体",
-      "count": 5,
+      "sector": "汽车零部",
+      "count": 3,
       "max_consecutive": 2,
       "leader": {
-        "name": "电科芯片",
-        "code": "600877",
+        "name": "铁流股份",
+        "code": "603926",
         "consecutive": 2
       },
       "stocks": [
         {
-          "name": "电科芯片",
-          "code": "600877",
+          "name": "双环传动",
+          "code": "002472",
+          "consecutive": 1,
+          "change_pct": 10.011049270629883,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "铁流股份",
+          "code": "603926",
           "consecutive": 2,
-          "change_pct": 9.982332229614258,
+          "change_pct": 10.0,
           "is_st": false,
           "is_new_stock_locked": false
         },
         {
-          "name": "至纯科技",
-          "code": "603690",
+          "name": "新坐标",
+          "code": "603040",
           "consecutive": 1,
-          "change_pct": 10.026247024536133,
-          "is_st": false,
-          "is_new_stock_locked": false
-        },
-        {
-          "name": "大为股份",
-          "code": "002213",
-          "consecutive": 1,
-          "change_pct": 9.995027542114258,
-          "is_st": false,
-          "is_new_stock_locked": false
-        },
-        {
-          "name": "矽电股份",
-          "code": "301629",
-          "consecutive": 1,
-          "change_pct": 20.00217056274414,
-          "is_st": false,
-          "is_new_stock_locked": false
-        },
-        {
-          "name": "汇顶科技",
-          "code": "603160",
-          "consecutive": 1,
-          "change_pct": 9.996304512023926,
-          "is_st": false,
-          "is_new_stock_locked": false
-        }
-      ]
-    },
-    {
-      "sector": "元件",
-      "count": 3,
-      "max_consecutive": 1,
-      "leader": {
-        "name": "超声电子",
-        "code": "000823",
-        "consecutive": 1
-      },
-      "stocks": [
-        {
-          "name": "超声电子",
-          "code": "000823",
-          "consecutive": 1,
-          "change_pct": 9.989806175231934,
-          "is_st": false,
-          "is_new_stock_locked": false
-        },
-        {
-          "name": "澳弘电子",
-          "code": "605058",
-          "consecutive": 1,
-          "change_pct": 10.00497817993164,
-          "is_st": false,
-          "is_new_stock_locked": false
-        },
-        {
-          "name": "中京电子",
-          "code": "002579",
-          "consecutive": 1,
-          "change_pct": 10.02031135559082,
+          "change_pct": 9.991827011108398,
           "is_st": false,
           "is_new_stock_locked": false
         }
@@ -146,6 +94,34 @@
       ]
     },
     {
+      "sector": "计算机设",
+      "count": 2,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "维宏股份",
+        "code": "300508",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "维宏股份",
+          "code": "300508",
+          "consecutive": 1,
+          "change_pct": 20.0,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "卡莱特",
+          "code": "301391",
+          "consecutive": 1,
+          "change_pct": 19.993412017822266,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
       "sector": "环境治理",
       "count": 2,
       "max_consecutive": 1,
@@ -196,6 +172,34 @@
           "code": "300608",
           "consecutive": 1,
           "change_pct": 19.977678298950195,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "造纸",
+      "count": 2,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "青山纸业",
+        "code": "600103",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "青山纸业",
+          "code": "600103",
+          "consecutive": 1,
+          "change_pct": 10.06289291381836,
+          "is_st": false,
+          "is_new_stock_locked": false
+        },
+        {
+          "name": "宜宾纸业",
+          "code": "600793",
+          "consecutive": 1,
+          "change_pct": 9.9781494140625,
           "is_st": false,
           "is_new_stock_locked": false
         }
@@ -322,6 +326,26 @@
       ]
     },
     {
+      "sector": "半导体",
+      "count": 1,
+      "max_consecutive": 2,
+      "leader": {
+        "name": "电科芯片",
+        "code": "600877",
+        "consecutive": 2
+      },
+      "stocks": [
+        {
+          "name": "电科芯片",
+          "code": "600877",
+          "consecutive": 2,
+          "change_pct": 9.982332229614258,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
       "sector": "其他电子",
       "count": 1,
       "max_consecutive": 1,
@@ -362,46 +386,6 @@
       ]
     },
     {
-      "sector": "装修建材",
-      "count": 1,
-      "max_consecutive": 3,
-      "leader": {
-        "name": "中旗新材",
-        "code": "001212",
-        "consecutive": 3
-      },
-      "stocks": [
-        {
-          "name": "中旗新材",
-          "code": "001212",
-          "consecutive": 3,
-          "change_pct": 9.996633529663086,
-          "is_st": false,
-          "is_new_stock_locked": false
-        }
-      ]
-    },
-    {
-      "sector": "汽车零部",
-      "count": 1,
-      "max_consecutive": 2,
-      "leader": {
-        "name": "铁流股份",
-        "code": "603926",
-        "consecutive": 2
-      },
-      "stocks": [
-        {
-          "name": "铁流股份",
-          "code": "603926",
-          "consecutive": 2,
-          "change_pct": 10.0,
-          "is_st": false,
-          "is_new_stock_locked": false
-        }
-      ]
-    },
-    {
       "sector": "电力",
       "count": 1,
       "max_consecutive": 1,
@@ -422,26 +406,6 @@
       ]
     },
     {
-      "sector": "造纸",
-      "count": 1,
-      "max_consecutive": 1,
-      "leader": {
-        "name": "青山纸业",
-        "code": "600103",
-        "consecutive": 1
-      },
-      "stocks": [
-        {
-          "name": "青山纸业",
-          "code": "600103",
-          "consecutive": 1,
-          "change_pct": 10.06289291381836,
-          "is_st": false,
-          "is_new_stock_locked": false
-        }
-      ]
-    },
-    {
       "sector": "通信设备",
       "count": 1,
       "max_consecutive": 1,
@@ -456,6 +420,126 @@
           "code": "000586",
           "consecutive": 1,
           "change_pct": 9.989258766174316,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "装修建材",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "公元股份",
+        "code": "002641",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "公元股份",
+          "code": "002641",
+          "consecutive": 1,
+          "change_pct": 9.968847274780273,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "通用设备",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "龙溪股份",
+        "code": "600592",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "龙溪股份",
+          "code": "600592",
+          "consecutive": 1,
+          "change_pct": 9.97392463684082,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "专用设备",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "天奇股份",
+        "code": "002009",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "天奇股份",
+          "code": "002009",
+          "consecutive": 1,
+          "change_pct": 9.974746704101562,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "自动化设",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "雷赛智能",
+        "code": "002979",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "雷赛智能",
+          "code": "002979",
+          "consecutive": 1,
+          "change_pct": 9.996206283569336,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "通信服务",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "二六三",
+        "code": "002467",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "二六三",
+          "code": "002467",
+          "consecutive": 1,
+          "change_pct": 10.081300735473633,
+          "is_st": false,
+          "is_new_stock_locked": false
+        }
+      ]
+    },
+    {
+      "sector": "专业工程",
+      "count": 1,
+      "max_consecutive": 1,
+      "leader": {
+        "name": "森特股份",
+        "code": "603098",
+        "consecutive": 1
+      },
+      "stocks": [
+        {
+          "name": "森特股份",
+          "code": "603098",
+          "consecutive": 1,
+          "change_pct": 10.036831855773926,
           "is_st": false,
           "is_new_stock_locked": false
         }
