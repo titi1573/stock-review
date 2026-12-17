@@ -1,0 +1,98 @@
+{
+  "total_count": 8,
+  "sectors": [
+    {
+      "sector": "房地产开",
+      "count": 2,
+      "stocks": [
+        {
+          "name": "福星股份",
+          "code": "000926",
+          "change_pct": -10.280373573303223,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "金科股份",
+          "code": "000656",
+          "change_pct": -9.523809432983398,
+          "consecutive_down": 4,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "IT服务Ⅱ",
+      "count": 2,
+      "stocks": [
+        {
+          "name": "荣联科技",
+          "code": "002642",
+          "change_pct": -10.0,
+          "consecutive_down": 3,
+          "reason": "待分析"
+        },
+        {
+          "name": "浙大网新",
+          "code": "600797",
+          "change_pct": -10.043196678161621,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "工程机械",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "华东重机",
+          "code": "002685",
+          "change_pct": -9.963985443115234,
+          "consecutive_down": 3,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "环保设备",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "法尔胜",
+          "code": "000890",
+          "change_pct": -9.965636253356934,
+          "consecutive_down": 2,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "专业服务",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "建研院",
+          "code": "603183",
+          "change_pct": -10.0217866897583,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "光伏设备",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "协鑫集成",
+          "code": "002506",
+          "change_pct": -9.944750785827637,
+          "consecutive_down": 2,
+          "reason": "待分析"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-17"
+}
