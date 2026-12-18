@@ -1,0 +1,144 @@
+{
+  "total_count": 12,
+  "sectors": [
+    {
+      "sector": "房地产开",
+      "count": 4,
+      "stocks": [
+        {
+          "name": "福星股份",
+          "code": "000926",
+          "change_pct": -10.416666030883789,
+          "consecutive_down": 2,
+          "reason": "待分析"
+        },
+        {
+          "name": "荣盛发展",
+          "code": "002146",
+          "change_pct": -9.333333015441895,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "绿地控股",
+          "code": "600606",
+          "change_pct": -10.091742515563965,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "金科股份",
+          "code": "000656",
+          "change_pct": -10.526315689086914,
+          "consecutive_down": 5,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "造纸",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "山鹰国际",
+          "code": "600567",
+          "change_pct": -9.473684310913086,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "通用设备",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "冰轮环境",
+          "code": "000811",
+          "change_pct": -9.991776466369629,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "养殖业",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "京基智农",
+          "code": "000048",
+          "change_pct": -9.975268363952637,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "汽车零部",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "北特科技",
+          "code": "603009",
+          "change_pct": -10.005008697509766,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "装修装饰",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "广田集团",
+          "code": "002482",
+          "change_pct": -10.204081535339355,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "服装家纺",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "美邦服饰",
+          "code": "002269",
+          "change_pct": -9.70873737335205,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "电网设备",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "红相股份",
+          "code": "300427",
+          "change_pct": -20.07648277282715,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "光伏设备",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "协鑫集成",
+          "code": "002506",
+          "change_pct": -9.815950393676758,
+          "consecutive_down": 3,
+          "reason": "待分析"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-18"
+}
