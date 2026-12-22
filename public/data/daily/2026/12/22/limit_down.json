@@ -1,0 +1,256 @@
+{
+  "total_count": 22,
+  "sectors": [
+    {
+      "sector": "房地产开",
+      "count": 4,
+      "stocks": [
+        {
+          "name": "首开股份",
+          "code": "600376",
+          "change_pct": -9.972298622131348,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "福星股份",
+          "code": "000926",
+          "change_pct": -10.389610290527344,
+          "consecutive_down": 4,
+          "reason": "待分析"
+        },
+        {
+          "name": "荣盛发展",
+          "code": "002146",
+          "change_pct": -9.836065292358398,
+          "consecutive_down": 3,
+          "reason": "待分析"
+        },
+        {
+          "name": "金科股份",
+          "code": "000656",
+          "change_pct": -10.8695650100708,
+          "consecutive_down": 7,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "IT服务Ⅱ",
+      "count": 3,
+      "stocks": [
+        {
+          "name": "浙大网新",
+          "code": "600797",
+          "change_pct": -9.947090148925781,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "电科数字",
+          "code": "600850",
+          "change_pct": -10.0,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "神州信息",
+          "code": "000555",
+          "change_pct": -9.972489356994629,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "通信设备",
+      "count": 2,
+      "stocks": [
+        {
+          "name": "东信和平",
+          "code": "002017",
+          "change_pct": -10.015649795532227,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        },
+        {
+          "name": "汇源通信",
+          "code": "000586",
+          "change_pct": -9.992070198059082,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "白色家电",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "长虹美菱",
+          "code": "000521",
+          "change_pct": -9.925093650817871,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "装修装饰",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "全筑股份",
+          "code": "603030",
+          "change_pct": -10.0,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "酒店餐饮",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "西安饮食",
+          "code": "000721",
+          "change_pct": -9.972298622131348,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "软件开发",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "格尔软件",
+          "code": "603232",
+          "change_pct": -9.995654106140137,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "化学原料",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "航锦科技",
+          "code": "000818",
+          "change_pct": -9.97586441040039,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "其他电源",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "中恒电气",
+          "code": "002364",
+          "change_pct": -10.00361156463623,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "造纸",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "山鹰国际",
+          "code": "600567",
+          "change_pct": -10.126582145690918,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "消费电子",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "国光电器",
+          "code": "002045",
+          "change_pct": -9.993247985839844,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "乘用车",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "千里科技",
+          "code": "601777",
+          "change_pct": -10.05221939086914,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "服装家纺",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "美邦服饰",
+          "code": "002269",
+          "change_pct": -9.523809432983398,
+          "consecutive_down": 3,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "半导体",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "电科芯片",
+          "code": "600877",
+          "change_pct": -10.006901741027832,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "汽车零部",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "天普股份",
+          "code": "605255",
+          "change_pct": -9.995206832885742,
+          "consecutive_down": 2,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "通信服务",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "二六三",
+          "code": "002467",
+          "change_pct": -9.96354866027832,
+          "consecutive_down": 1,
+          "reason": "待分析"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-22"
+}
