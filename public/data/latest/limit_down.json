@@ -1,180 +1,75 @@
 {
-  "total_count": 24,
+  "total_count": 14,
   "sectors": [
     {
       "sector": "房地产开",
-      "count": 5,
+      "count": 4,
       "stocks": [
         {
-          "name": "华发股份",
-          "code": "600325",
-          "change_pct": -9.740259170532227,
+          "name": "栖霞建设",
+          "code": "600533",
+          "change_pct": -10.0,
           "consecutive_down": 1,
-          "reason": "待分析"
-        },
-        {
-          "name": "绿地控股",
-          "code": "600606",
-          "change_pct": -9.89011001586914,
-          "consecutive_down": 1,
-          "reason": "待分析"
-        },
-        {
-          "name": "首开股份",
-          "code": "600376",
-          "change_pct": -9.84615421295166,
-          "consecutive_down": 2,
           "reason": "待分析"
         },
         {
           "name": "福星股份",
           "code": "000926",
-          "change_pct": -10.144927024841309,
-          "consecutive_down": 5,
+          "change_pct": -9.67741870880127,
+          "consecutive_down": 6,
+          "reason": "待分析"
+        },
+        {
+          "name": "盈新发展",
+          "code": "000620",
+          "change_pct": -9.756096839904785,
+          "consecutive_down": 1,
           "reason": "待分析"
         },
         {
           "name": "荣盛发展",
           "code": "002146",
-          "change_pct": -9.090909004211426,
-          "consecutive_down": 4,
+          "change_pct": -10.0,
+          "consecutive_down": 5,
           "reason": "待分析"
         }
       ]
     },
     {
       "sector": "乘用车",
-      "count": 2,
+      "count": 1,
       "stocks": [
         {
-          "name": "千里科技",
-          "code": "601777",
-          "change_pct": -10.014513969421387,
-          "consecutive_down": 2,
-          "reason": "待分析"
-        },
-        {
-          "name": "海马汽车",
-          "code": "000572",
-          "change_pct": -9.85915470123291,
+          "name": "众泰汽车",
+          "code": "000980",
+          "change_pct": -9.701492309570312,
           "consecutive_down": 1,
           "reason": "待分析"
         }
       ]
     },
     {
-      "sector": "工程咨询",
+      "sector": "家电零部",
       "count": 1,
       "stocks": [
         {
-          "name": "地铁设计",
-          "code": "003013",
-          "change_pct": -10.014727592468262,
+          "name": "三星新材",
+          "code": "603578",
+          "change_pct": -9.961315155029297,
           "consecutive_down": 1,
           "reason": "待分析"
         }
       ]
     },
     {
-      "sector": "专业工程",
+      "sector": "小家电",
       "count": 1,
       "stocks": [
         {
-          "name": "圣晖集成",
-          "code": "603163",
-          "change_pct": -10.003329277038574,
+          "name": "九阳股份",
+          "code": "002242",
+          "change_pct": -9.991898536682129,
           "consecutive_down": 1,
-          "reason": "待分析"
-        }
-      ]
-    },
-    {
-      "sector": "塑料",
-      "count": 1,
-      "stocks": [
-        {
-          "name": "艾艾精工",
-          "code": "603580",
-          "change_pct": -9.995606422424316,
-          "consecutive_down": 1,
-          "reason": "待分析"
-        }
-      ]
-    },
-    {
-      "sector": "光学光电",
-      "count": 1,
-      "stocks": [
-        {
-          "name": "联创电子",
-          "code": "002036",
-          "change_pct": -9.954751014709473,
-          "consecutive_down": 1,
-          "reason": "待分析"
-        }
-      ]
-    },
-    {
-      "sector": "化学制品",
-      "count": 1,
-      "stocks": [
-        {
-          "name": "鼎际得",
-          "code": "603255",
-          "change_pct": -10.00772762298584,
-          "consecutive_down": 1,
-          "reason": "待分析"
-        }
-      ]
-    },
-    {
-      "sector": "半导体",
-      "count": 1,
-      "stocks": [
-        {
-          "name": "电科芯片",
-          "code": "600877",
-          "change_pct": -9.969325065612793,
-          "consecutive_down": 2,
-          "reason": "待分析"
-        }
-      ]
-    },
-    {
-      "sector": "环保设备",
-      "count": 1,
-      "stocks": [
-        {
-          "name": "法尔胜",
-          "code": "000890",
-          "change_pct": -10.065646171569824,
-          "consecutive_down": 1,
-          "reason": "待分析"
-        }
-      ]
-    },
-    {
-      "sector": "饲料",
-      "count": 1,
-      "stocks": [
-        {
-          "name": "天马科技",
-          "code": "603668",
-          "change_pct": -10.041841506958008,
-          "consecutive_down": 1,
-          "reason": "待分析"
-        }
-      ]
-    },
-    {
-      "sector": "通信设备",
-      "count": 1,
-      "stocks": [
-        {
-          "name": "汇源通信",
-          "code": "000586",
-          "change_pct": -9.955946922302246,
-          "consecutive_down": 2,
           "reason": "待分析"
         }
       ]
@@ -186,59 +81,46 @@
         {
           "name": "立航科技",
           "code": "603261",
-          "change_pct": -9.992597579956055,
-          "consecutive_down": 1,
-          "reason": "待分析"
-        }
-      ]
-    },
-    {
-      "sector": "通用设备",
-      "count": 1,
-      "stocks": [
-        {
-          "name": "锋龙股份",
-          "code": "002931",
-          "change_pct": -10.001786231994629,
-          "consecutive_down": 1,
-          "reason": "待分析"
-        }
-      ]
-    },
-    {
-      "sector": "消费电子",
-      "count": 1,
-      "stocks": [
-        {
-          "name": "国光电器",
-          "code": "002045",
-          "change_pct": -9.977494239807129,
+          "change_pct": -9.991776466369629,
           "consecutive_down": 2,
           "reason": "待分析"
         }
       ]
     },
     {
-      "sector": "基础建设",
+      "sector": "环保设备",
       "count": 1,
       "stocks": [
         {
-          "name": "灵动股份",
-          "code": "603955",
-          "change_pct": -10.0,
+          "name": "中创环保",
+          "code": "300056",
+          "change_pct": -19.965869903564453,
           "consecutive_down": 1,
           "reason": "待分析"
         }
       ]
     },
     {
-      "sector": "教育",
+      "sector": "汽车零部",
       "count": 1,
       "stocks": [
         {
-          "name": "中公教育",
-          "code": "002607",
-          "change_pct": -10.071942329406738,
+          "name": "天普股份",
+          "code": "605255",
+          "change_pct": -10.0,
+          "consecutive_down": 4,
+          "reason": "待分析"
+        }
+      ]
+    },
+    {
+      "sector": "炼化及贸",
+      "count": 1,
+      "stocks": [
+        {
+          "name": "东华能源",
+          "code": "002221",
+          "change_pct": -9.97304630279541,
           "consecutive_down": 1,
           "reason": "待分析"
         }
@@ -251,21 +133,21 @@
         {
           "name": "美邦服饰",
           "code": "002269",
-          "change_pct": -10.526315689086914,
-          "consecutive_down": 4,
+          "change_pct": -10.29411792755127,
+          "consecutive_down": 5,
           "reason": "待分析"
         }
       ]
     },
     {
-      "sector": "汽车零部",
+      "sector": "教育",
       "count": 1,
       "stocks": [
         {
-          "name": "天普股份",
-          "code": "605255",
-          "change_pct": -9.986684799194336,
-          "consecutive_down": 3,
+          "name": "中公教育",
+          "code": "002607",
+          "change_pct": -9.600000381469727,
+          "consecutive_down": 2,
           "reason": "待分析"
         }
       ]
@@ -277,12 +159,12 @@
         {
           "name": "山鹰国际",
           "code": "600567",
-          "change_pct": -9.85915470123291,
-          "consecutive_down": 2,
+          "change_pct": -9.375,
+          "consecutive_down": 3,
           "reason": "待分析"
         }
       ]
     }
   ],
-  "date": "2026-12-23"
+  "date": "2026-12-24"
 }
